@@ -1,31 +1,40 @@
-# CGPA Calculator
+﻿# CGPA Tracker
 
-A simple web-based calculator for calculating **SGPA and CGPA** across semesters.
+A lightweight, responsive academic performance tracker built using HTML, CSS and JavaScript.
 
-### Features
+## Live Website
 
-* Calculate SGPA and CGPA
-* Add subjects, credits, and grades
-* Save **Sem 1–8** academic history locally
-* Automatically calculate cumulative CGPA
-* Simple, responsive interface
-* No backend or database
+[Open CGPA Tracker](https://dodiyariya6.github.io/CGPA_Calculator/)
 
-### Tech Stack
+## Features
 
-* HTML
-* CSS
-* JavaScript
-* Browser LocalStorage
+- Credit-weighted SGPA and CGPA calculations
+- AR20 grading system
+- Eight-semester academic records
+- Subject-wise grades and credits
+- Official and estimated semester results
+- Separate official and predicted CGPA
+- Grouped bar charts
+- Target CGPA planner
+- Light and dark themes
+- Automatic local saving
+- Backup, restore and clear all
+- Mobile-friendly design
 
-### Privacy
+## Privacy
 
-Semester history is stored locally in the browser and is **not uploaded to GitHub or any server**.
+Academic records are stored locally in the browser.
+Personal grades and backup files are not uploaded to GitHub.
 
-### Run
+## Technology
 
-Open `cgpa_calculator.html` in your browser.
+HTML, CSS and vanilla JavaScript.
+No backend, external dependencies or paid services.
 
----
+## Hosting
 
-Made for keeping CGPA calculations out of the calculator graveyard.
+Hosted using GitHub Pages.
+
+## Version
+
+2.1

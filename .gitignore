@@ -1,13 +1,5 @@
-.claude/
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Editor
-.vscode/
-
-# Local data / backups
 *.json
+*.zip
 *.bak
-
+.env
+__pycache__/
